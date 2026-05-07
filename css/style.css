@@ -1,0 +1,78 @@
+
+body {
+    background-color: #141414; 
+    color: white;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+.card {
+    background-color: #1f1f1f; 
+    width: 380px;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.card-image img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%; 
+    object-fit: cover;
+    margin-bottom: 25px;
+}
+
+
+.category {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #c5f82a; 
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+
+.description {
+    font-size: 14px;
+    color: #ffffff;
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+
+.menu ul {
+    list-style: none; 
+    padding: 0;
+    margin: 0;
+}
+
+.menu ul li {
+    margin-bottom: 16px; 
+}
+
+
+.menu ul li a {
+    display: block;
+    background-color: #333333;
+    color: white;
+    text-decoration: none; 
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: all 0.3s ease; 
+}
+
+
+.menu ul li a:hover {
+    background-color: #c5f82a; 
+    color: #141414; 
+}
